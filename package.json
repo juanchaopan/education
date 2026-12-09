@@ -38,24 +38,24 @@
     "lesson:review": "node scripts/lesson-review.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.65.0",
-    "@swc/core": "^1.16.22",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@swc/core": "^1.16.30",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.8",
-    "@types/node": "^24.19.2",
+    "@testing-library/user-event": "^14.6.14",
+    "@types/node": "^24.19.4",
     "@types/pg": "^8.23.1",
-    "concurrently": "^10.0.7",
-    "dependency-cruiser": "^18.7.2",
+    "concurrently": "^10.1.0",
+    "dependency-cruiser": "^18.9.0",
     "drizzle-kit": "^0.31.11",
     "jscpd": "^5.4.3",
-    "jsdom": "^31.0.0",
-    "oxlint": "^1.92.0",
-    "prettier": "^3.9.10",
+    "jsdom": "^31.0.1",
+    "oxlint": "^1.96.0",
+    "prettier": "^3.10.2",
     "tsx": "^4.23.15",
     "typescript": "~7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
